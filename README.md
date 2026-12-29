@@ -1,3 +1,22 @@
+# Frontend CI/CD — GitHub Actions & Docker
+
+Навчальна робота з автоматизації збірки фронтенду та публікації Docker-образу.
+
+**Стек:** GitHub Actions · Docker · nginx · Vite · pnpm · GHCR
+
+## Workflow
+
+```text
+Checkout → Node.js + pnpm → Build → Docker image → GHCR
+```
+
+[Конфігурація GitHub Actions](.github/workflows/fe-docker-ghcr.yml) · [Dockerfile](Dockerfile) · [Залежності](package.json)
+
+Workflow передбачає ручний запуск і push у main або feature-гілки. Файл CI налаштований; успішний запуск і публікація образу окремо не підтверджені.
+
+<details>
+<summary>Детальний навчальний звіт та матеріали</summary>
+
 # Практично-лабораторне заняття №8
 # Неперервна інтеграція: GitHub Actions + GHCR (Front-end)
 
@@ -104,3 +123,8 @@ Workflow містить **1 job**: `build_and_push`, який виконуєть
   `docker pull ghcr.io/fawxxc/fe-ci-project:latest`
 
 > Примітка: для збірки Docker-образу потрібен файл `Dockerfile` у корені репозиторію.
+
+</details>
+
+---
+[Усі проєкти / Developer Portfolio](https://github.com/fawxxc/l5-6/blob/main/PORTFOLIO.md)
